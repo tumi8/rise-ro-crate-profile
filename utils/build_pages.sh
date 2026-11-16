@@ -16,11 +16,12 @@ REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 cd "$REPO_ROOT"
 
 OUTPUT_DIR="public"
+# rise_ro_crate_profile_pydantic.py is the name of rise_ro_crate_profile.py in versions up to 1.0.1
 COMPANION_FILES="\
 types.csv vocabulary.csv context.jsonld \
 ro-crate-metadata.json rise-ro-crate-profile-structure.svg \
 rise-ro-crate-profile-schema.json rise-ro-crate-profile.ts \
-rise_ro_crate_profile_pydantic.py"
+rise_ro_crate_profile.py rise_ro_crate_profile_pydantic.py"
 
 # Build one version page.
 # $1: source directory containing profile_definition.json, resources/ and generated_profile/

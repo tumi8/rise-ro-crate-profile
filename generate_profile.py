@@ -794,8 +794,8 @@ def generate_markdown(data):
                  "(rise-ro-crate-profile-schema.json)")
     lines.append("- TypeScript interfaces — [rise-ro-crate-profile.ts]"
                  "(rise-ro-crate-profile.ts)")
-    lines.append("- Pydantic models — [rise_ro_crate_profile_pydantic.py]"
-                 "(rise_ro_crate_profile_pydantic.py)")
+    lines.append("- Pydantic models — [rise_ro_crate_profile.py]"
+                 "(rise_ro_crate_profile.py)")
     lines.append("")
 
     prefixes = data["prefixes"]
@@ -1243,9 +1243,9 @@ def generate_typescript(data):
 
 def generate_pydantic_models(data, less_strict_object_reference=True):
     """
-    Generate Pydantic models (rise_ro_crate_profile_pydantic.py)
+    Generate Pydantic models (rise_ro_crate_profile.py)
     """
-    print("Generating rise_ro_crate_profile_pydantic.py...")
+    print("Generating rise_ro_crate_profile.py...")
 
     lines = []
     lines.append('"""')
@@ -1599,7 +1599,7 @@ def generate_pydantic_models(data, less_strict_object_reference=True):
     lines.append('')
 
     # Write output
-    out_path = os.path.join(OUTPUT_DIR, "rise_ro_crate_profile_pydantic.py")
+    out_path = os.path.join(OUTPUT_DIR, "rise_ro_crate_profile.py")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 

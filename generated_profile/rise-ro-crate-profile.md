@@ -33,7 +33,7 @@ The following resources help developers implement or verify crates against this 
 
 - JSON Schema — [rise-ro-crate-profile-schema.json](rise-ro-crate-profile-schema.json)
 - TypeScript interfaces — [rise-ro-crate-profile.ts](rise-ro-crate-profile.ts)
-- Pydantic models — [rise_ro_crate_profile_pydantic.py](rise_ro_crate_profile_pydantic.py)
+- Pydantic models — [rise_ro_crate_profile.py](rise_ro_crate_profile.py)
 
 ## Related Specifications
 
