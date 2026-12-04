@@ -205,8 +205,8 @@ reversed diagonal fill/.style 2 args={fill=#2, path picture={
 
         \node[typeCommandFile,align=right] at (3,-4.25) (CommandFile) {};
         \node[font=\footnotesize, minimum width=2cm, minimum height=0.75cm, anchor=north east] at (CommandFile.north east) (typeCommandFileReset) {\refProfileType{CommandFile} or};
-        \node[font=\scriptsize, minimum width=3cm, minimum height=0.75cm, anchor=south west] at (CommandFile.south west) (typeCommandFileReset) {\refProfileTypeAlias{-Bootstrap}{ComandFileBootstrap}, \refProfileTypeAlias{-Setup}{CommandFileSetup}, \refProfileTypeAlias{-Copy}{ComandFileCopy}};
-        \node[typeCommandFileReset] at (CommandFile.north west) (typeCommandFileReset) {\scriptsize\refProfileTypeAlias{-Reset}{ComandFileReset}};
+        \node[font=\scriptsize, minimum width=3cm, minimum height=0.75cm, anchor=south west] at (CommandFile.south west) (typeCommandFileReset) {\refProfileTypeAlias{-Bootstrap}{CommandFileBootstrap}, \refProfileTypeAlias{-Setup}{CommandFileSetup}, \refProfileTypeAlias{-Copy}{CommandFileCopy}};
+        \node[typeCommandFileReset] at (CommandFile.north west) (typeCommandFileReset) {\scriptsize\refProfileTypeAlias{-Reset}{CommandFileReset}};
         \draw[draw=TUMDarkGray, dash pattern=on 3.5pt off 2.5pt] (CommandFile.west) -- ++(1,0) -- ++(0,0.75);
 
         \node[typeCommandFileLooped] at (-3,-7) (CommandFileLooped) {\refProfileType{CommandFileLooped}};
@@ -294,7 +294,7 @@ reversed diagonal fill/.style 2 args={fill=#2, path picture={
             node[midway, label]{\refProfileProperty{CommandFile}{variableSet}};
 
         \draw[reference] ([yshift=0.3cm]CommandFile.east) -- ($([yshift=0.3cm]CommandFile.east -| File.west)$)
-            node[midway, label]{\texttt{\{}\refProfileProperty{CommandFile}{status},~\refProfileProperty{CommandFile}{stderr},~\refProfileProperty{CommandFile}{stderr}\texttt{\}}};
+            node[midway, label]{\texttt{\{}\refProfileProperty{CommandFile}{status},~\refProfileProperty{CommandFile}{stdout},~\refProfileProperty{CommandFile}{stderr}\texttt{\}}};
 
         \draw[listReferenceY] ([yshift=0.5ex]CommandFile.east) -- ($([yshift=0.5ex]CommandFile.east -| File.west)$)
             node[midway, label, yshift=-0.5ex]{\refProfileProperty{CommandFile}{resultData}};
@@ -322,7 +322,7 @@ reversed diagonal fill/.style 2 args={fill=#2, path picture={
 
 
         \draw[reference] ([yshift=0.45cm]LoopRun.east) -- ($([yshift=0.45cm]LoopRun.east -| File.west)$)
-            node[midway, label]{\texttt{\{}\refProfileProperty{LoopRun}{status},~\refProfileProperty{LoopRun}{stderr},~\refProfileProperty{LoopRun}{stderr}\texttt{\}}};
+            node[midway, label]{\texttt{\{}\refProfileProperty{LoopRun}{status},~\refProfileProperty{LoopRun}{stdout},~\refProfileProperty{LoopRun}{stderr}\texttt{\}}};
 
         \draw[listReferenceY] ([yshift=0.15cm+0.5ex]LoopRun.east) -- ($([yshift=0.15cm+0.5ex]LoopRun.east -| File.west)$)
             node[midway, label, yshift=-0.5ex]{\refProfileProperty{CommandFile}{resultData}};
