@@ -6,7 +6,7 @@ lint:
   stage: lint
   image: python:3.14
   before_script:
-    - pip install -q ruff
+    - pip install -q ruff==0.17.6
   script:
     - ruff check --line-length 120 generate_profile.py validate_metadata.py
 

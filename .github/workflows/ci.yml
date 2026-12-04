@@ -17,7 +17,7 @@ jobs:
           python-version: "3.14"
 
       - name: Install ruff
-        run: pip install -q ruff
+        run: pip install -q ruff==0.17.6
 
       - name: Lint
         run: ruff check --line-length 120 generate_profile.py validate_metadata.py
