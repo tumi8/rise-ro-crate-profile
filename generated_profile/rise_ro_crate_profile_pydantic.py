@@ -1,6 +1,6 @@
 """
 Auto-generated Pydantic models for Research Infrastructure Shareable Experiments RO-Crate Profile (RISE RO-Crate Profile)
-Version: 1.0.0
+Version: 1.0.1
 """
 
 # flake8: noqa
@@ -596,12 +596,12 @@ class ProfileDefinition(BaseModel):
 
 
 class RISEROCrateProfile(ProfileDefinition):
-    """Prefilled profile definition for Research Infrastructure Shareable Experiments RO-Crate Profile v1.0.0"""
-    id: Literal['https://tumi8.github.io/rise-ro-crate-profile/1.0.0/'] = Field(default='https://tumi8.github.io/rise-ro-crate-profile/1.0.0/', alias='@id')
+    """Prefilled profile definition for Research Infrastructure Shareable Experiments RO-Crate Profile v1.0.1"""
+    id: Literal['https://tumi8.github.io/rise-ro-crate-profile/1.0.1/'] = Field(default='https://tumi8.github.io/rise-ro-crate-profile/1.0.1/', alias='@id')
     type: List[Literal['CreativeWork', 'Profile']] = Field(default=['CreativeWork', 'Profile'], alias='@type')
     name: Literal['Research Infrastructure Shareable Experiments RO-Crate Profile'] = Field(default='Research Infrastructure Shareable Experiments RO-Crate Profile')
     alternateName: Literal['RISE RO-Crate Profile'] = Field(default='RISE RO-Crate Profile')
-    version: Literal['1.0.0'] = Field(default='1.0.0')
+    version: Literal['1.0.1'] = Field(default='1.0.1')
 
     model_config = ConfigDict(populate_by_name=True, extra='forbid')
 
