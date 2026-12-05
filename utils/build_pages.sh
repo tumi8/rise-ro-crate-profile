@@ -71,12 +71,16 @@ for TAG in $TAGS; do
     # Copy favicon from resources (not generated)
     [ -f "resources/favicon.svg" ] && cp "resources/favicon.svg" "$VERSION_DIR/"
 
+    # Discard regenerated files (tracked in git) so the next checkout is not blocked
+    # by local changes, e.g. when a newer dependency produces slightly different output.
+    git checkout -- generated_profile
+
     LATEST_TAG="$TAG"
     echo "    -> Built $VERSION_DIR/"
 done
 
-# Return to original ref
-git checkout "$ORIGINAL_REF" --quiet 2>/dev/null || true
+# Return to original ref (must succeed, otherwise "dev" would be built from the last tag)
+git checkout "$ORIGINAL_REF" --quiet
 
 # Build "dev" version from current commit
 echo "=== Building version: dev ==="
