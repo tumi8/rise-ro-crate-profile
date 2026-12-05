@@ -366,7 +366,7 @@
                     "type": "object",
                     "properties": {
                         "@id": {
-                            "const": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/"
+                            "const": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/"
                         }
                     },
                     "required": [
@@ -1262,7 +1262,7 @@
             "type": "object",
             "properties": {
                 "@id": {
-                    "const": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/"
+                    "const": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/"
                 },
                 "@type": {
                     "const": [
@@ -1277,7 +1277,7 @@
                     "const": "RISE RO-Crate Profile"
                 },
                 "version": {
-                    "const": "1.0.0"
+                    "const": "1.0.1"
                 }
             },
             "required": [

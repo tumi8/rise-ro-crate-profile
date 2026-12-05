@@ -22,7 +22,7 @@
             "name": "Research Infrastructure Shareable Experiments RO-Crate Profile (RISE RO-Crate Profile) description",
             "encodingFormat": "text/markdown",
             "about": {
-                "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/"
+                "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/"
             }
         },
         {
@@ -237,7 +237,7 @@
             }
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/",
             "@type": [
                 "Dataset",
                 "Profile"
@@ -382,14 +382,14 @@
                     "@id": "#hasVocabulary"
                 }
             ],
-            "datePublished": "2026-06-16T01:58:03.972",
+            "datePublished": "2026-12-05T00:00:28.216",
             "isProfileOf": "https://w3id.org/ro/crate/1.2"
         },
         {
             "@id": "ro-crate-metadata.json",
             "@type": "CreativeWork",
             "about": {
-                "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/"
+                "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/"
             },
             "license": {
                 "@id": "https://mit-license.org/"
@@ -402,123 +402,123 @@
             "name": "Namespace for RISE RO-Crate Profile",
             "hasDefinedTerm": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileBootstrap"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileBootstrap"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileCopy"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileCopy"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileLooped"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileLooped"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileReset"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileReset"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileSetup"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileSetup"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#Experiment"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#Experiment"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#ExperimentNode"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#ExperimentNode"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#LoopRun"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#LoopRun"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#OSImage"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#OSImage"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#bootParameters"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#bootParameters"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#bootedImage"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#bootedImage"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#bootstrapCommands"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#bootstrapCommands"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#copiedData"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#copiedData"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#destinationPath"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#destinationPath"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#energyMeasurements"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#energyMeasurements"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#executedCommands"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#executedCommands"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#executedOn"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#executedOn"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#experimentController"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#experimentController"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#experimentNodes"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#experimentNodes"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#experimentWorkflow"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#experimentWorkflow"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#hardware"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#hardware"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#includedOSImages"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#includedOSImages"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#invokedBy"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#invokedBy"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#invokedCommands"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#invokedCommands"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#loopRuns"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#loopRuns"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#recursiveCopy"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#recursiveCopy"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#resultData"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#resultData"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#runOfLoopedCommand"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#runOfLoopedCommand"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#setupCommands"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#setupCommands"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#sourcePath"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#sourcePath"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#status"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#status"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#stderr"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#stderr"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#stdout"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#stdout"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#supplementaryData"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#supplementaryData"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#topology"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#topology"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#variableSet"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#variableSet"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#visualizedTopology"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#visualizedTopology"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile",
             "@type": [
                 "DefinedTerm",
                 "rdfs:Class"
@@ -528,7 +528,7 @@
             "description": "A file containing commands to be executed on an experiment node."
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileBootstrap",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileBootstrap",
             "@type": [
                 "DefinedTerm",
                 "rdfs:Class"
@@ -538,7 +538,7 @@
             "description": "A command file for bootstrapping an experiment node."
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileCopy",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileCopy",
             "@type": [
                 "DefinedTerm",
                 "rdfs:Class"
@@ -548,7 +548,7 @@
             "description": "A command file for copying data to an experiment node."
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileLooped",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileLooped",
             "@type": [
                 "DefinedTerm",
                 "rdfs:Class"
@@ -558,7 +558,7 @@
             "description": "A command file that iterates over an array of parameters."
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileReset",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileReset",
             "@type": [
                 "DefinedTerm",
                 "rdfs:Class"
@@ -568,7 +568,7 @@
             "description": "A command file for resetting an experiment node."
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileSetup",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileSetup",
             "@type": [
                 "DefinedTerm",
                 "rdfs:Class"
@@ -578,7 +578,7 @@
             "description": "A command file for setting up an experiment node."
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#Experiment",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#Experiment",
             "@type": [
                 "DefinedTerm",
                 "rdfs:Class"
@@ -588,7 +588,7 @@
             "description": "An experiment conducted in a research infrastructure."
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#ExperimentNode",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#ExperimentNode",
             "@type": [
                 "DefinedTerm",
                 "rdfs:Class"
@@ -598,7 +598,7 @@
             "description": "An experiment node of a research infrastructure."
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#LoopRun",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#LoopRun",
             "@type": [
                 "DefinedTerm",
                 "rdfs:Class"
@@ -608,7 +608,7 @@
             "description": "A single run of a looped command file."
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#OSImage",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#OSImage",
             "@type": [
                 "DefinedTerm",
                 "rdfs:Class"
@@ -618,7 +618,7 @@
             "description": "An operating system image booted on an experiment node."
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#bootParameters",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#bootParameters",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -628,7 +628,7 @@
             "description": "List of boot parameters",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileReset"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileReset"
                 }
             ],
             "rangeIncludes": [
@@ -638,7 +638,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#bootedImage",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#bootedImage",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -648,7 +648,7 @@
             "description": "Link to the booted image",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileReset"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileReset"
                 }
             ],
             "rangeIncludes": [
@@ -656,12 +656,12 @@
                     "@id": "https://w3id.org/ro/terms/workflow-run#ContainerImage"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#OSImage"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#OSImage"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#bootstrapCommands",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#bootstrapCommands",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -671,17 +671,17 @@
             "description": "Links to invoked bootstrap commands",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileReset"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileReset"
                 }
             ],
             "rangeIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileBootstrap"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileBootstrap"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#copiedData",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#copiedData",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -691,7 +691,7 @@
             "description": "Links to copied data if included in the crate",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileCopy"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileCopy"
                 }
             ],
             "rangeIncludes": [
@@ -704,7 +704,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#destinationPath",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#destinationPath",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -714,7 +714,7 @@
             "description": "Destination path of the data to be copied",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileCopy"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileCopy"
                 }
             ],
             "rangeIncludes": [
@@ -724,7 +724,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#energyMeasurements",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#energyMeasurements",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -734,13 +734,13 @@
             "description": "Links to energy measurement data",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#Experiment"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#Experiment"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#LoopRun"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#LoopRun"
                 }
             ],
             "rangeIncludes": [
@@ -753,7 +753,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#executedCommands",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#executedCommands",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -763,32 +763,32 @@
             "description": "Executed commands on the experiment nodes",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#Experiment"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#Experiment"
                 }
             ],
             "rangeIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileBootstrap"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileBootstrap"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileCopy"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileCopy"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileLooped"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileLooped"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileReset"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileReset"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileSetup"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileSetup"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#executedOn",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#executedOn",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -798,20 +798,20 @@
             "description": "Experiment node executing the command",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileLooped"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileLooped"
                 }
             ],
             "rangeIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#ExperimentNode"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#ExperimentNode"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#experimentController",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#experimentController",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -821,7 +821,7 @@
             "description": "Software or tools used for the experiment management and execution",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#Experiment"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#Experiment"
                 }
             ],
             "rangeIncludes": [
@@ -834,7 +834,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#experimentNodes",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#experimentNodes",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -844,17 +844,17 @@
             "description": "Experiment nodes that are part of the experiment",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#Experiment"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#Experiment"
                 }
             ],
             "rangeIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#ExperimentNode"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#ExperimentNode"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#experimentWorkflow",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#experimentWorkflow",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -864,7 +864,7 @@
             "description": "Link to a file that describes the experiment workflow",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#Experiment"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#Experiment"
                 }
             ],
             "rangeIncludes": [
@@ -874,7 +874,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#hardware",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#hardware",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -884,7 +884,7 @@
             "description": "Link to a hardware file of the experiment node",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#ExperimentNode"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#ExperimentNode"
                 }
             ],
             "rangeIncludes": [
@@ -894,7 +894,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#includedOSImages",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#includedOSImages",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -904,17 +904,17 @@
             "description": "OS images that are part of the experiment",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#Experiment"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#Experiment"
                 }
             ],
             "rangeIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#OSImage"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#OSImage"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#invokedBy",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#invokedBy",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -924,20 +924,20 @@
             "description": "If the command is invoked by a parent command",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 }
             ],
             "rangeIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#LoopRun"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#LoopRun"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#invokedCommands",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#invokedCommands",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -947,20 +947,20 @@
             "description": "Links to invoked subcommands",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#LoopRun"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#LoopRun"
                 }
             ],
             "rangeIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#loopRuns",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#loopRuns",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -970,17 +970,17 @@
             "description": "Links to the individual loop runs",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileLooped"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileLooped"
                 }
             ],
             "rangeIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#LoopRun"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#LoopRun"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#recursiveCopy",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#recursiveCopy",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -990,7 +990,7 @@
             "description": "If the data is copied recursively",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileCopy"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileCopy"
                 }
             ],
             "rangeIncludes": [
@@ -1000,7 +1000,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#resultData",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#resultData",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -1010,13 +1010,13 @@
             "description": "Links to result data",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#Experiment"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#Experiment"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#LoopRun"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#LoopRun"
                 }
             ],
             "rangeIncludes": [
@@ -1029,7 +1029,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#runOfLoopedCommand",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#runOfLoopedCommand",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -1039,17 +1039,17 @@
             "description": "Link to the looped command file",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#LoopRun"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#LoopRun"
                 }
             ],
             "rangeIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileLooped"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileLooped"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#setupCommands",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#setupCommands",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -1059,17 +1059,17 @@
             "description": "Links to invoked setup commands",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileReset"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileReset"
                 }
             ],
             "rangeIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileSetup"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileSetup"
                 }
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#sourcePath",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#sourcePath",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -1079,7 +1079,7 @@
             "description": "Source path of the data to be copied",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileCopy"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileCopy"
                 }
             ],
             "rangeIncludes": [
@@ -1089,7 +1089,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#status",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#status",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -1099,10 +1099,10 @@
             "description": "Return code or link to the status file",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#LoopRun"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#LoopRun"
                 }
             ],
             "rangeIncludes": [
@@ -1115,7 +1115,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#stderr",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#stderr",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -1125,10 +1125,10 @@
             "description": "Link to the stderr file",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#LoopRun"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#LoopRun"
                 }
             ],
             "rangeIncludes": [
@@ -1138,7 +1138,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#stdout",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#stdout",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -1148,10 +1148,10 @@
             "description": "Link to the stdout file",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#LoopRun"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#LoopRun"
                 }
             ],
             "rangeIncludes": [
@@ -1161,7 +1161,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#supplementaryData",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#supplementaryData",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -1171,7 +1171,7 @@
             "description": "Links to additional data that is relevant to the experiment",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#Experiment"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#Experiment"
                 }
             ],
             "rangeIncludes": [
@@ -1184,7 +1184,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#topology",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#topology",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -1194,7 +1194,7 @@
             "description": "Link to a network topology file of the experiment node",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#ExperimentNode"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#ExperimentNode"
                 }
             ],
             "rangeIncludes": [
@@ -1204,7 +1204,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#variableSet",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#variableSet",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -1214,10 +1214,10 @@
             "description": "Link to a variable set file",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFile"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFile"
                 },
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#CommandFileLooped"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#CommandFileLooped"
                 }
             ],
             "rangeIncludes": [
@@ -1227,7 +1227,7 @@
             ]
         },
         {
-            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#visualizedTopology",
+            "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#visualizedTopology",
             "@type": [
                 "DefinedTerm",
                 "rdf:Property"
@@ -1237,7 +1237,7 @@
             "description": "Link to a visualized network topology file of the experiment node",
             "domainIncludes": [
                 {
-                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.0/#ExperimentNode"
+                    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/#ExperimentNode"
                 }
             ],
             "rangeIncludes": [
