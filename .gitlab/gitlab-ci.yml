@@ -15,7 +15,7 @@ pages:
   image: python:3.14
   before_script:
     - apt-get update -qq && apt-get install -y -qq pandoc > /dev/null
-    - pip install -q rocratepcc
+    - pip install -q -r requirements.txt
     # Fetch all tags (CI does shallow clones by default)
     - git fetch --tags
   script:
