@@ -4,6 +4,9 @@ on:
   release:
     types: [published]
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -16,10 +19,12 @@ jobs:
 
       # PyPI versions cannot be replaced, so never publish a release whose tag does not match the profile version
       - name: Check that the release tag matches the profile version
+        env:
+          TAG: ${{ github.event.release.tag_name }}
         run: |
-          VERSION=$(python -c "import json; print(json.load(open('profile_definition.json'))['metadata']['version'])")
-          if [ "$VERSION" != "${{ github.event.release.tag_name }}" ]; then
-            echo "Release tag ${{ github.event.release.tag_name }} does not match profile version $VERSION"
+          VERSION=$(python -c "import tomllib; print(tomllib.load(open('generated_profile/pyproject.toml', 'rb'))['project']['version'])")
+          if [ "$VERSION" != "$TAG" ]; then
+            echo "Release tag $TAG does not match profile version $VERSION"
             exit 1
           fi
 
