@@ -255,6 +255,14 @@
                     "@id": "https://orcid.org/0000-0001-6328-1047"
                 }
             ],
+            "keywords": [
+                "research infrastructure",
+                "testbed",
+                "computer science",
+                "experiment execution",
+                "experiment documentation"
+            ],
+            "version": "1.0.1",
             "hasPart": [
                 {
                     "@id": "rise-ro-crate-profile.md"
@@ -382,10 +390,14 @@
                     "@id": "#hasVocabulary"
                 }
             ],
-            "datePublished": "2026-12-05T01:53:29.0945880Z",
+            "datePublished": "2026-12-11T15:17:36.3007560Z",
             "isProfileOf": {
                 "@id": "https://w3id.org/ro/crate/1.2"
-            }
+            },
+            "identifier": [
+                "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/",
+                "https://doi.org/10.5281/zenodo.20797264"
+            ]
         },
         {
             "@id": "ro-crate-metadata.json",
