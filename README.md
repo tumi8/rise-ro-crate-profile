@@ -42,6 +42,7 @@ The profile is defined in `profile_definition.json`. The script `generate_profil
 - `rise-ro-crate-profile-schema.json` — JSON Schema for validation
 - `rise-ro-crate-profile.ts` — TypeScript interfaces
 - `rise_ro_crate_profile.py` — Pydantic models
+- `pyproject.toml` / `LICENSE` — Packaging of the Pydantic models
 
 All output files are written to the folder `generated_profile/`.
 
@@ -49,8 +50,8 @@ The Pydantic models can be installed with pip as the module `rise_ro_crate_profi
 Pin a commit, or the tag of a version released after 1.0.1 (older tags cannot be installed):
 
 ```bash
-pip install "rise-ro-crate-profile @ git+https://github.com/tumi8/rise-ro-crate-profile.git@<commit>"
-pip install "rise-ro-crate-profile @ git+https://github.com/tumi8/rise-ro-crate-profile.git@<version>"
+pip install "rise-ro-crate-profile @ git+https://github.com/tumi8/rise-ro-crate-profile.git@<commit>#subdirectory=generated_profile"
+pip install "rise-ro-crate-profile @ git+https://github.com/tumi8/rise-ro-crate-profile.git@<version>#subdirectory=generated_profile"
 ```
 
 ### Profile Validation

@@ -8,7 +8,7 @@ lint:
   before_script:
     - pip install -q ruff==0.17.6
   script:
-    - pip install -q .
+    - pip install -q ./generated_profile
     - python -c "import rise_ro_crate_profile"
     - ruff check --line-length 120 generate_profile.py validate_metadata.py
 

@@ -18,7 +18,7 @@ jobs:
 
       - name: Install package
         run: |
-          pip install -q .
+          pip install -q ./generated_profile
           python -c "import rise_ro_crate_profile"
 
       - name: Install ruff

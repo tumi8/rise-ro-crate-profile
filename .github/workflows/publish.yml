@@ -1,0 +1,50 @@
+name: Publish to PyPI
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      # PyPI versions cannot be replaced, so never publish a release whose tag does not match the profile version
+      - name: Check that the release tag matches the profile version
+        run: |
+          VERSION=$(python -c "import json; print(json.load(open('profile_definition.json'))['metadata']['version'])")
+          if [ "$VERSION" != "${{ github.event.release.tag_name }}" ]; then
+            echo "Release tag ${{ github.event.release.tag_name }} does not match profile version $VERSION"
+            exit 1
+          fi
+
+      - name: Build package
+        run: |
+          pip install -q build
+          python -m build generated_profile --outdir dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  publish:
+    runs-on: ubuntu-latest
+    needs: build
+    environment:
+      name: pypi
+      url: https://pypi.org/p/rise-ro-crate-profile
+    permissions:
+      id-token: write  # Trusted publishing, no API token needed
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+      - uses: pypa/gh-action-pypi-publish@release/v1

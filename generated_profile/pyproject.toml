@@ -1,0 +1,43 @@
+# Auto-generated from profile_definition.json
+[build-system]
+requires = ["setuptools >= 77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rise-ro-crate-profile"
+version = "1.0.1"
+description = "Pydantic models of the RISE RO-Crate profile"
+authors = [{ name = "Eric Hauser" }, { name = "Kilian Warmuth" }]
+license = "MIT"
+requires-python = ">= 3.9"
+dependencies = ["pydantic >= 2"]
+
+[project.readme]
+content-type = "text/markdown"
+text = '''
+# RISE RO-Crate Profile: Pydantic models
+
+Pydantic models of the [Research Infrastructure Shareable Experiments RO-Crate Profile](https://tumi8.github.io/rise-ro-crate-profile/1.0.1/), version 1.0.1.
+
+## Installation
+
+```bash
+pip install rise-ro-crate-profile
+```
+
+## Usage
+
+```python
+from rise_ro_crate_profile import ROCrateMetadata
+
+with open("ro-crate-metadata.json", encoding="utf-8") as f:
+    crate = ROCrateMetadata.model_validate_json(f.read())
+```
+'''
+
+[project.urls]
+Documentation = "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/"
+Repository = "https://github.com/tumi8/rise-ro-crate-profile"
+
+[tool.setuptools]
+py-modules = ["rise_ro_crate_profile"]
