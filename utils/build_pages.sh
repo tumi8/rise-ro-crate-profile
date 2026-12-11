@@ -2,9 +2,11 @@
 # Build GitLab Pages: generates versioned profile pages from git tags.
 # Usage: ./build_pages.sh
 #
-# For each git tag, checks out that tag, runs generate_profile.py,
-# converts rise-ro-crate-profile.md to index.html via Pandoc, and copies companion
-# files into public/<version>/. Creates a root redirect to the latest version.
+# Released versions (git tags) are built from the files committed at that tag, so they stay
+# exactly as released and are not affected by later changes to the generator or its dependencies.
+# Only the "dev" version is generated from the current commit with generate_profile.py.
+# For each version, rise-ro-crate-profile.md is converted to index.html via Pandoc and the
+# companion files are copied into public/<version>/. Creates a root redirect to the latest version.
 
 set -euo pipefail
 
@@ -14,12 +16,48 @@ REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 cd "$REPO_ROOT"
 
 OUTPUT_DIR="public"
-TEMPLATE="resources/page_template.html"
 COMPANION_FILES="\
 types.csv vocabulary.csv context.jsonld \
 ro-crate-metadata.json rise-ro-crate-profile-structure.svg \
 rise-ro-crate-profile-schema.json rise-ro-crate-profile.ts \
 rise_ro_crate_profile_pydantic.py"
+
+# Build one version page.
+# $1: source directory containing profile_definition.json, resources/ and generated_profile/
+# $2: target directory
+# $3: suffix for the page titles (e.g. " (dev)")
+build_version() {
+    local SRC="$1" DEST="$2" SUFFIX="$3"
+    mkdir -p "$DEST"
+
+    # Extract titles from profile metadata
+    local TITLE TAB_TITLE
+    TITLE=$(python -c "import json, sys; print(json.load(open(sys.argv[1]))['metadata']['name'])" "$SRC/profile_definition.json")
+    TAB_TITLE=$(python -c "import json, sys; print(json.load(open(sys.argv[1]))['metadata']['name_short'])" "$SRC/profile_definition.json")
+
+    # Convert markdown to HTML with Pandoc
+    pandoc "$SRC/generated_profile/rise-ro-crate-profile.md" \
+        -o "$DEST/index.html" \
+        --standalone \
+        --template="$SRC/resources/page_template.html" \
+        --metadata title="$TITLE$SUFFIX" \
+        --metadata tabtitle="$TAB_TITLE$SUFFIX" \
+        --from=gfm
+
+    # Copy companion files
+    for FILE in $COMPANION_FILES; do
+        if [ -f "$SRC/generated_profile/$FILE" ]; then
+            cp "$SRC/generated_profile/$FILE" "$DEST/"
+        fi
+    done
+
+    # Copy favicon from resources (not generated)
+    if [ -f "$SRC/resources/favicon.svg" ]; then
+        cp "$SRC/resources/favicon.svg" "$DEST/"
+    fi
+
+    echo "    -> Built $DEST/"
+}
 
 rm -rf "$OUTPUT_DIR"
 mkdir -p "$OUTPUT_DIR"
@@ -33,82 +71,25 @@ if [ -z "$TAGS" ]; then
 fi
 
 LATEST_TAG=""
-
-# Save current branch/commit to return to later
-ORIGINAL_REF=$(git rev-parse HEAD)
+TMP_DIR=$(mktemp -d)
+trap 'rm -rf "$TMP_DIR"' EXIT
 
 for TAG in $TAGS; do
     echo "=== Building version: $TAG ==="
-    VERSION_DIR="$OUTPUT_DIR/$TAG"
-    mkdir -p "$VERSION_DIR"
 
-    # Checkout the tag
-    git checkout "$TAG" --quiet
+    # Extract the files committed at the tag (no checkout, the working tree stays untouched)
+    TAG_DIR="$TMP_DIR/$TAG"
+    mkdir -p "$TAG_DIR"
+    git archive "$TAG" profile_definition.json resources generated_profile | tar -x -C "$TAG_DIR"
 
-    # Run the profile generator
-    python generate_profile.py
-
-    # Extract titles from profile metadata
-    TITLE=$(python -c "import json; print(json.load(open('profile_definition.json'))['metadata']['name'])")
-    TAB_TITLE=$(python -c "import json; print(json.load(open('profile_definition.json'))['metadata']['name_short'])")
-
-    # Convert markdown to HTML with Pandoc
-    pandoc "generated_profile/rise-ro-crate-profile.md" \
-        -o "$VERSION_DIR/index.html" \
-        --standalone \
-        --template="$TEMPLATE" \
-        --metadata title="$TITLE" \
-        --metadata tabtitle="$TAB_TITLE" \
-        --from=gfm
-
-    # Copy companion files
-    for FILE in $COMPANION_FILES; do
-        if [ -f "generated_profile/$FILE" ]; then
-            cp "generated_profile/$FILE" "$VERSION_DIR/"
-        fi
-    done
-
-    # Copy favicon from resources (not generated)
-    [ -f "resources/favicon.svg" ] && cp "resources/favicon.svg" "$VERSION_DIR/"
-
-    # Discard regenerated files (tracked in git) so the next checkout is not blocked
-    # by local changes, e.g. when a newer dependency produces slightly different output.
-    git checkout -- generated_profile
-
+    build_version "$TAG_DIR" "$OUTPUT_DIR/$TAG" ""
     LATEST_TAG="$TAG"
-    echo "    -> Built $VERSION_DIR/"
 done
-
-# Return to original ref (must succeed, otherwise "dev" would be built from the last tag)
-git checkout "$ORIGINAL_REF" --quiet
 
 # Build "dev" version from current commit
 echo "=== Building version: dev ==="
-DEV_DIR="$OUTPUT_DIR/dev"
-mkdir -p "$DEV_DIR"
-
 python generate_profile.py
-
-TITLE=$(python -c "import json; print(json.load(open('profile_definition.json'))['metadata']['name'])")
-TAB_TITLE=$(python -c "import json; print(json.load(open('profile_definition.json'))['metadata']['name_short'])")
-
-pandoc "generated_profile/rise-ro-crate-profile.md" \
-    -o "$DEV_DIR/index.html" \
-    --standalone \
-    --template="$TEMPLATE" \
-    --metadata title="$TITLE (dev)" \
-    --metadata tabtitle="$TAB_TITLE (dev)" \
-    --from=gfm
-
-for FILE in $COMPANION_FILES; do
-    if [ -f "generated_profile/$FILE" ]; then
-        cp "generated_profile/$FILE" "$DEV_DIR/"
-    fi
-done
-
-# Copy favicon from resources (not generated)
-[ -f "resources/favicon.svg" ] && cp "resources/favicon.svg" "$DEV_DIR/"
-echo "    -> Built $DEV_DIR/"
+build_version "." "$OUTPUT_DIR/dev" " (dev)"
 
 # Create root redirect to latest tagged version
 cat > "$OUTPUT_DIR/index.html" <<EOF
