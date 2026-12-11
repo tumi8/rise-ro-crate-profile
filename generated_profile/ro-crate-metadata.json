@@ -382,8 +382,10 @@
                     "@id": "#hasVocabulary"
                 }
             ],
-            "datePublished": "2026-12-05T00:00:28.216",
-            "isProfileOf": "https://w3id.org/ro/crate/1.2"
+            "datePublished": "2026-12-05T01:53:29.0945880Z",
+            "isProfileOf": {
+                "@id": "https://w3id.org/ro/crate/1.2"
+            }
         },
         {
             "@id": "ro-crate-metadata.json",
@@ -394,7 +396,9 @@
             "license": {
                 "@id": "https://mit-license.org/"
             },
-            "conformsTo": "https://w3id.org/ro/crate/1.2"
+            "conformsTo": {
+                "@id": "https://w3id.org/ro/crate/1.2"
+            }
         },
         {
             "@id": "vocabulary.csv",
