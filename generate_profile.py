@@ -674,6 +674,8 @@ def generate_profile_crate(data):
         name = profile_name_full,
         description = meta["description"],
         license = lic,
+        version = meta["version"],
+        keywords = meta.get("keywords"),
         used_types = types,
         resource_descriptors = resourceDescriptors,
         authors = authors
@@ -686,6 +688,12 @@ def generate_profile_crate(data):
 
     string = profile.ToROCrateJsonString(spaces = 4)
     base_profile = json.loads(string)
+
+    # Set identifier (not supported by the library)
+    for entry in base_profile["@graph"]:
+        if entry["@id"] == spec_id:
+            entry["identifier"] = [spec_id, *meta.get("additional_identifiers", [])]
+            break
 
     # Add Vocabulary Terms
     # Manually set hasArtifact for vocabulary (not supported by the library)
