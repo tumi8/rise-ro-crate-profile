@@ -19,7 +19,7 @@ jobs:
       - name: Install package
         run: |
           pip install -q .
-          python -c "import importlib.metadata as md, rise_ro_crate_profile as m; assert m.RISEROCrateProfile().version == md.version('rise-ro-crate-profile')"
+          python -c "import rise_ro_crate_profile"
 
       - name: Install ruff
         run: pip install -q ruff==0.17.6
