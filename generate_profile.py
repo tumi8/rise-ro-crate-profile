@@ -803,7 +803,8 @@ def generate_markdown(data):
     lines.append("- TypeScript interfaces — [rise-ro-crate-profile.ts]"
                  "(rise-ro-crate-profile.ts)")
     lines.append("- Pydantic models — [rise_ro_crate_profile.py]"
-                 "(rise_ro_crate_profile.py)")
+                 "(rise_ro_crate_profile.py), also available on "
+                 "[PyPI](https://pypi.org/project/rise-ro-crate-profile/)")
     lines.append("")
 
     prefixes = data["prefixes"]

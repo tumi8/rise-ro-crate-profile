@@ -1,5 +1,5 @@
 // Auto-generated from profile_definition.json
-// Version: 1.0.1
+// Version: 1.1.0
 
 /** Reference to another entity by @id */
 export interface EntityRef {
@@ -335,13 +335,13 @@ export interface ProfileDefinition {
   version: string;
 }
 
-/** Prefilled profile definition for Research Infrastructure Shareable Experiments RO-Crate Profile v1.0.1 */
+/** Prefilled profile definition for Research Infrastructure Shareable Experiments RO-Crate Profile v1.1.0 */
 export const RISE_RO_CRATE_PROFILE: ProfileDefinition = {
-    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/",
+    "@id": "https://tumi8.github.io/rise-ro-crate-profile/1.1.0/",
     "@type": ["CreativeWork", "Profile"],
     name: "Research Infrastructure Shareable Experiments RO-Crate Profile",
     alternateName: "RISE RO-Crate Profile",
-    version: "1.0.1",
+    version: "1.1.0",
 };
 
 /** The root data entity that represents the crate, as defined by RO-Crate. */

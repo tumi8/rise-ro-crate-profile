@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rise-ro-crate-profile"
-version = "1.0.1"
+version = "1.1.0"
 description = "Pydantic models of the RISE RO-Crate profile"
 authors = [{ name = "Eric Hauser" }, { name = "Kilian Warmuth" }]
 license = "MIT"
@@ -17,7 +17,7 @@ content-type = "text/markdown"
 text = '''
 # RISE RO-Crate Profile: Pydantic models
 
-Pydantic models of the [Research Infrastructure Shareable Experiments RO-Crate Profile](https://tumi8.github.io/rise-ro-crate-profile/1.0.1/), version 1.0.1.
+Pydantic models of the [Research Infrastructure Shareable Experiments RO-Crate Profile](https://tumi8.github.io/rise-ro-crate-profile/1.1.0/), version 1.1.0.
 
 ## Installation
 
@@ -36,7 +36,7 @@ with open("ro-crate-metadata.json", encoding="utf-8") as f:
 '''
 
 [project.urls]
-Documentation = "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/"
+Documentation = "https://tumi8.github.io/rise-ro-crate-profile/1.1.0/"
 Repository = "https://github.com/tumi8/rise-ro-crate-profile"
 Paper = "https://doi.org/10.1145/3820002.3828591"
 

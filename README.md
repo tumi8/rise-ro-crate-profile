@@ -46,12 +46,16 @@ The profile is defined in `profile_definition.json`. The script `generate_profil
 
 All output files are written to the folder `generated_profile/`.
 
-The Pydantic models can be installed with pip as the module `rise_ro_crate_profile`.
-Pin a commit, or the tag of a version released after 1.0.1 (older tags cannot be installed):
+The Pydantic models are available on [PyPI](https://pypi.org/project/rise-ro-crate-profile/) as the module `rise_ro_crate_profile`:
+
+```bash
+pip install rise-ro-crate-profile
+```
+
+To install an unreleased state, pin a commit:
 
 ```bash
 pip install "rise-ro-crate-profile @ git+https://github.com/tumi8/rise-ro-crate-profile.git@<commit>#subdirectory=generated_profile"
-pip install "rise-ro-crate-profile @ git+https://github.com/tumi8/rise-ro-crate-profile.git@<version>#subdirectory=generated_profile"
 ```
 
 ### Profile Validation
