@@ -6,6 +6,16 @@ export interface EntityRef {
   "@id": string;
 }
 
+/** Describes the metadata file itself */
+export interface MetadataFileDescriptor {
+    "@id": "ro-crate-metadata.json";
+    "@type": "CreativeWork";
+    /** Root data entity */
+    about: EntityRef;
+    /** RO-Crate version */
+    conformsTo: EntityRef;
+}
+
 /** A person */
 export interface Person {
     "@id": string;
@@ -337,7 +347,7 @@ export const RISE_RO_CRATE_PROFILE: ProfileDefinition = {
 /** The root data entity that represents the crate, as defined by RO-Crate. */
 export interface RootDataEntry extends Omit<Dataset, "@type"> {
   "@id": string;
-  "@type": "RootDataEntry";
+  "@type": "Dataset";
   /** Name of the crate */
   name: string;
   /** Description of the crate */
@@ -594,4 +604,36 @@ export interface ExperimentNode {
   topology?: EntityRef;
   /** Link to a visualized network topology file of the experiment node */
   visualizedTopology?: EntityRef;
+}
+
+/** Any entity of a RISE crate */
+export type GraphEntity =
+  | MetadataFileDescriptor
+  | Person
+  | Organization
+  | Role
+  | CreativeWork
+  | ScholarlyArticle
+  | WebPage
+  | License
+  | FileType
+  | ProfileDefinition
+  | RootDataEntry
+  | Experiment
+  | File
+  | Dataset
+  | CommandFile
+  | CommandFileLooped
+  | LoopRun
+  | CommandFileBootstrap
+  | CommandFileSetup
+  | CommandFileReset
+  | OSImage
+  | CommandFileCopy
+  | ExperimentNode;
+
+/** Complete RO-Crate metadata file */
+export interface ROCrateMetadata {
+  "@context": string | (string | object)[] | object;
+  "@graph": GraphEntity[];
 }

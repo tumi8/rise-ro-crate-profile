@@ -1228,7 +1228,9 @@ def generate_typescript(data):
 
         output_lines.append('  "@id": string;')
 
-        output_lines.append(f'  "@type": "{e_name}";')
+        # The root data entity is a Dataset in RO-Crate
+        type_name = "Dataset" if e_name == "RootDataEntry" else e_name
+        output_lines.append(f'  "@type": "{type_name}";')
 
         # Properties
         for prop in entity.get("properties", []):
@@ -1242,6 +1244,20 @@ def generate_typescript(data):
             output_lines.append('  conformsTo: EntityRef;')
 
         output_lines.append("}\n")
+
+    # Generate GraphEntity and ROCrateMetadata containers
+    graph_types = [
+        "MetadataFileDescriptor", "Person", "Organization", "Role", "CreativeWork", "ScholarlyArticle",
+        "WebPage", "License", "FileType", "ProfileDefinition", *[e["name"] for e in entities]
+    ]
+    output_lines.append("/** Any entity of a RISE crate */")
+    output_lines.append("export type GraphEntity =\n  | " + "\n  | ".join(graph_types) + ";\n")
+
+    output_lines.append("/** Complete RO-Crate metadata file */")
+    output_lines.append("export interface ROCrateMetadata {")
+    output_lines.append('  "@context": string | (string | object)[] | object;')
+    output_lines.append('  "@graph": GraphEntity[];')
+    output_lines.append("}\n")
 
     # Write output
     out_path = os.path.join(OUTPUT_DIR, "rise-ro-crate-profile.ts")
@@ -1468,7 +1484,9 @@ def generate_pydantic_models(data, less_strict_object_reference=True):
 
 
         lines.append("    id: str = Field(..., alias='@id')")
-        lines.append(f"    type: Literal['{class_name}'] = Field(default='{class_name}', alias='@type')")
+        # The root data entity is a Dataset in RO-Crate
+        type_name = "Dataset" if class_name == "RootDataEntry" else class_name
+        lines.append(f"    type: Literal['{type_name}'] = Field(default='{type_name}', alias='@type')")
         has_own_fields = True
 
         # Add conformsTo for RootDataEntry
@@ -1572,7 +1590,9 @@ def generate_pydantic_models(data, less_strict_object_reference=True):
 
     # Collect all class names for the graph Union
     all_class_names = [e["name"] for e in entities]
-    base_model_names = ["Person", "Organization", "Role", "CreativeWork", "ScholarlyArticle", "WebPage"]
+    base_model_names = [
+        "MetadataFileDescriptor", "Person", "Organization", "Role", "CreativeWork", "ScholarlyArticle", "WebPage"
+    ]
     # License class names
     for lic in static_defs.get("licenses", []):
         base_model_names.append(license_spdx_to_class_name(lic["spdx_id"]))
