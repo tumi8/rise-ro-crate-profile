@@ -834,6 +834,15 @@ def generate_markdown(data):
                 if t.get("source"):
                     used_sources.add(t["source"])
 
+    lines.append("## Publication")
+    lines.append("")
+    lines.append("This profile is described in the following paper:")
+    lines.append("")
+    lines.append("- Eric Hauser, Kilian Warmuth, Marcel Kempf, Lennard Harte, and Georg Carle. 2026. "
+                 "[RISE: An RO-Crate Profile for Standardizing Research Infrastructure Experimental Artifacts]"
+                 "(https://doi.org/10.1145/3820002.3828591). ACM REP '26.")
+    lines.append("")
+
     lines.append("## Related Specifications")
     lines.append("")
     lines.append("This profile builds upon the following specifications:")
@@ -1688,6 +1697,7 @@ text = '''
 [project.urls]
 Documentation = "{profile_url}"
 Repository = "{meta["repository"]}"
+Paper = "https://doi.org/10.1145/3820002.3828591"
 
 [tool.setuptools]
 py-modules = ["rise_ro_crate_profile"]
