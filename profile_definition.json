@@ -6,6 +6,16 @@
         "url": "https://tumi8.github.io/rise-ro-crate-profile/",
         "repository": "https://github.com/tumi8/rise-ro-crate-profile",
         "version": "1.0.1",
+        "keywords": [
+            "research infrastructure",
+            "testbed",
+            "computer science",
+            "experiment execution",
+            "experiment documentation"
+        ],
+        "additional_identifiers": [
+            "https://doi.org/10.5281/zenodo.20797264"
+        ],
         "authors": [
             {
                 "name": "Eric Hauser",

@@ -1,5 +1,15 @@
 // @ts-nocheck
 
+/** Describes the metadata file itself */
+export interface MetadataFileDescriptor {
+    "@id": "ro-crate-metadata.json";
+    "@type": "CreativeWork";
+    /** Root data entity */
+    about: EntityRef;
+    /** RO-Crate version */
+    conformsTo: EntityRef;
+}
+
 /** A person */
 export interface Person {
     "@id": string;

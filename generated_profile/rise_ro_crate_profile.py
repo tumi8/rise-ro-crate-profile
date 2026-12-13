@@ -20,6 +20,16 @@ class EntityReference(BaseModel):
     model_config = ConfigDict(populate_by_name=True, extra='forbid')
 
 
+class MetadataFileDescriptor(BaseModel):
+    """Describes the metadata file itself"""
+    id: Literal['ro-crate-metadata.json'] = Field(default='ro-crate-metadata.json', alias='@id')
+    type: Literal['CreativeWork'] = Field(default='CreativeWork', alias='@type')
+    about: EntityReference  # Root data entity
+    conformsTo: EntityReference  # RO-Crate version
+
+    model_config = ConfigDict(populate_by_name=True, extra='forbid')
+
+
 class Person(BaseModel):
     """A person"""
     id: str = Field(..., alias='@id')
@@ -395,7 +405,7 @@ class RootDataEntry(Dataset):
     """The root data entity that represents the crate, as defined by RO-Crate."""
 
     id: str = Field(..., alias='@id')
-    type: Literal['RootDataEntry'] = Field(default='RootDataEntry', alias='@type')
+    type: Literal['Dataset'] = Field(default='Dataset', alias='@type')
     conformsTo: EntityReference  # Profile this crate conforms to
     name: str  # Name of the crate
     description: Optional[str] = None  # Description of the crate
@@ -609,7 +619,7 @@ class RISEROCrateProfile(ProfileDefinition):
 class ROCrateGraph(BaseModel):
     """RO-Crate @graph container."""
 
-    graph: List[Union[RootDataEntry, Experiment, File, Dataset, CommandFile, CommandFileLooped, LoopRun, CommandFileBootstrap, CommandFileSetup, CommandFileReset, OSImage, CommandFileCopy, ExperimentNode, Person, Organization, Role, CreativeWork, ScholarlyArticle, WebPage, LicenseApache20, LicenseCcBy40, LicenseCcBySa40, LicenseCc010, LicenseGpl30OrLater, LicenseMit, CreditRoleConceptualization, CreditRoleDataCuration, CreditRoleFormalAnalysis, CreditRoleFundingAcquisition, CreditRoleInvestigation, CreditRoleMethodology, CreditRoleProjectAdministration, CreditRoleResources, CreditRoleSoftware, CreditRoleSupervision, CreditRoleValidation, CreditRoleVisualization, CreditRoleWritingOriginalDraft, CreditRoleWritingReviewAndEditing, CustomJSONDataFormat, CustomPDF15Format, ProfileDefinition, EntityReference]] = Field(..., alias='@graph')
+    graph: List[Union[RootDataEntry, Experiment, File, Dataset, CommandFile, CommandFileLooped, LoopRun, CommandFileBootstrap, CommandFileSetup, CommandFileReset, OSImage, CommandFileCopy, ExperimentNode, MetadataFileDescriptor, Person, Organization, Role, CreativeWork, ScholarlyArticle, WebPage, LicenseApache20, LicenseCcBy40, LicenseCcBySa40, LicenseCc010, LicenseGpl30OrLater, LicenseMit, CreditRoleConceptualization, CreditRoleDataCuration, CreditRoleFormalAnalysis, CreditRoleFundingAcquisition, CreditRoleInvestigation, CreditRoleMethodology, CreditRoleProjectAdministration, CreditRoleResources, CreditRoleSoftware, CreditRoleSupervision, CreditRoleValidation, CreditRoleVisualization, CreditRoleWritingOriginalDraft, CreditRoleWritingReviewAndEditing, CustomJSONDataFormat, CustomPDF15Format, ProfileDefinition, EntityReference]] = Field(..., alias='@graph')
 
     model_config = ConfigDict(populate_by_name=True, extra='forbid')
 
@@ -618,6 +628,6 @@ class ROCrateMetadata(BaseModel):
     """Complete RO-Crate metadata file."""
 
     context: Union[str, List[Any], dict] = Field(..., alias='@context')
-    graph: List[Union[RootDataEntry, Experiment, File, Dataset, CommandFile, CommandFileLooped, LoopRun, CommandFileBootstrap, CommandFileSetup, CommandFileReset, OSImage, CommandFileCopy, ExperimentNode, Person, Organization, Role, CreativeWork, ScholarlyArticle, WebPage, LicenseApache20, LicenseCcBy40, LicenseCcBySa40, LicenseCc010, LicenseGpl30OrLater, LicenseMit, CreditRoleConceptualization, CreditRoleDataCuration, CreditRoleFormalAnalysis, CreditRoleFundingAcquisition, CreditRoleInvestigation, CreditRoleMethodology, CreditRoleProjectAdministration, CreditRoleResources, CreditRoleSoftware, CreditRoleSupervision, CreditRoleValidation, CreditRoleVisualization, CreditRoleWritingOriginalDraft, CreditRoleWritingReviewAndEditing, CustomJSONDataFormat, CustomPDF15Format, ProfileDefinition, EntityReference]] = Field(..., alias='@graph')
+    graph: List[Union[RootDataEntry, Experiment, File, Dataset, CommandFile, CommandFileLooped, LoopRun, CommandFileBootstrap, CommandFileSetup, CommandFileReset, OSImage, CommandFileCopy, ExperimentNode, MetadataFileDescriptor, Person, Organization, Role, CreativeWork, ScholarlyArticle, WebPage, LicenseApache20, LicenseCcBy40, LicenseCcBySa40, LicenseCc010, LicenseGpl30OrLater, LicenseMit, CreditRoleConceptualization, CreditRoleDataCuration, CreditRoleFormalAnalysis, CreditRoleFundingAcquisition, CreditRoleInvestigation, CreditRoleMethodology, CreditRoleProjectAdministration, CreditRoleResources, CreditRoleSoftware, CreditRoleSupervision, CreditRoleValidation, CreditRoleVisualization, CreditRoleWritingOriginalDraft, CreditRoleWritingReviewAndEditing, CustomJSONDataFormat, CustomPDF15Format, ProfileDefinition, EntityReference]] = Field(..., alias='@graph')
 
     model_config = ConfigDict(populate_by_name=True, extra='forbid')
