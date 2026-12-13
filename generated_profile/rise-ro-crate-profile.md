@@ -37,7 +37,7 @@ The following resources help developers implement or verify crates against this 
 
 ## Publication
 
-This profile is described in the following paper:
+If you use this profile, please cite our paper:
 
 - Eric Hauser, Kilian Warmuth, Marcel Kempf, Lennard Harte, and Georg Carle. 2026. [RISE: An RO-Crate Profile for Standardizing Research Infrastructure Experimental Artifacts](https://doi.org/10.1145/3820002.3828591). ACM REP '26.
 

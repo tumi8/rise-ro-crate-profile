@@ -836,7 +836,7 @@ def generate_markdown(data):
 
     lines.append("## Publication")
     lines.append("")
-    lines.append("This profile is described in the following paper:")
+    lines.append("If you use this profile, please cite our paper:")
     lines.append("")
     lines.append("- Eric Hauser, Kilian Warmuth, Marcel Kempf, Lennard Harte, and Georg Carle. 2026. "
                  "[RISE: An RO-Crate Profile for Standardizing Research Infrastructure Experimental Artifacts]"
