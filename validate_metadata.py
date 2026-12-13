@@ -781,8 +781,10 @@ def validate_ro_crate(schema_path, metadata_path):
         print("✅ Semantic validation passed.")
 
     # Final summary
-    if not errors and not semantic_errors:
+    is_valid = not errors and not semantic_errors
+    if is_valid:
         print("\n✅ All validations PASSED: The RO-Crate metadata file is valid.")
+    return is_valid
 
 
 if __name__ == "__main__":
@@ -794,4 +796,5 @@ if __name__ == "__main__":
 
     args = parser.parse_args()
 
-    validate_ro_crate(args.schema, args.metadata)
+    if not validate_ro_crate(args.schema, args.metadata):
+        sys.exit(1)
