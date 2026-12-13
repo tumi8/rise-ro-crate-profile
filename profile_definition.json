@@ -5,7 +5,7 @@
         "description": "An RO-Crate profile for packaging metadata and artifacts of experiments conducted in research infrastructures. It defines a vocabulary to describe entities like executed commands, experiment nodes, and resulting data to enable transparent and reproducible experimentation.",
         "url": "https://tumi8.github.io/rise-ro-crate-profile/",
         "repository": "https://github.com/tumi8/rise-ro-crate-profile",
-        "version": "1.0.1",
+        "version": "1.1.0",
         "keywords": [
             "research infrastructure",
             "testbed",
