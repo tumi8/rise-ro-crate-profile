@@ -62,6 +62,16 @@ The script `validate_metadata.py` validates if a `ro-crate-metadata.json` file c
 python validate_metadata.py path/to/ro-crate-metadata.json
 ```
 
+The exit code is `0` if the crate is valid and `1` otherwise.
+
+By default, the crate is validated against the profile version in this repository.
+To validate a crate that uses another version, download the JSON Schema of that version and pass it with `--schema`:
+
+```bash
+curl -O https://tumi8.github.io/rise-ro-crate-profile/<version>/rise-ro-crate-profile-schema.json
+python validate_metadata.py --schema rise-ro-crate-profile-schema.json path/to/ro-crate-metadata.json
+```
+
 > **Note:** This validator is a work in progress. The main validation logic is functional, but not every edge case may be covered yet.
 
 ### Utility Scripts
