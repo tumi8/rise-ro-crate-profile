@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: If you use this profile, please cite our paper.
+title: Research Infrastructure Shareable Experiments RO-Crate Profile (RISE RO-Crate Profile)
+type: software
+authors:
+  - family-names: Hauser
+    given-names: Eric
+    orcid: https://orcid.org/0000-0002-5378-3905
+  - family-names: Warmuth
+    given-names: Kilian
+    orcid: https://orcid.org/0000-0001-6328-1047
+license: MIT
+repository-code: https://github.com/tumi8/rise-ro-crate-profile
+url: https://tumi8.github.io/rise-ro-crate-profile/
+doi: 10.5281/zenodo.20797264
+preferred-citation:
+  type: conference-paper
+  title: "RISE: An RO-Crate Profile for Standardizing Research Infrastructure Experimental Artifacts"
+  authors:
+    - family-names: Hauser
+      given-names: Eric
+      orcid: https://orcid.org/0000-0002-5378-3905
+    - family-names: Warmuth
+      given-names: Kilian
+      orcid: https://orcid.org/0000-0001-6328-1047
+    - family-names: Kempf
+      given-names: Marcel
+      orcid: https://orcid.org/0000-0001-7540-776X
+    - family-names: Harte
+      given-names: Lennard
+      orcid: https://orcid.org/0000-0001-5834-0372
+    - family-names: Carle
+      given-names: Georg
+      orcid: https://orcid.org/0000-0002-2347-1839
+  collection-title: Proceedings of the 4th ACM Conference on Reproducibility and Replicability
+  conference:
+    name: ACM REP '26
+    city: Delft
+    country: NL
+  publisher:
+    name: ACM
+  year: 2026
+  month: 7
+  start: 167
+  end: 178
+  doi: 10.1145/3820002.3828591

@@ -14,7 +14,7 @@ The following tools are used to generate, validate, or modify the profile.
 1. Create the virtual environment:
 
     ```bash
-    bash utils/create-venv.sh
+    bash utils/create_venv.sh
     ```
 
     This creates `venv-rise-profile/` in the repository root and installs dependencies from `requirements.txt`.
@@ -78,9 +78,28 @@ python validate_metadata.py --schema rise-ro-crate-profile-schema.json path/to/r
 
 | Script | Description |
 |---|---|
-| `utils/create-venv.sh` | Creates and initializes the virtual environment |
+| `utils/create_venv.sh` | Creates and initializes the virtual environment |
 | `utils/build_pages.sh` | Builds versioned profile pages from git tags (used by CI) |
 | `utils/build_structure_svg.sh` | Compiles the structure diagram from LaTeX to SVG |
+
+## Citation
+
+If you use this profile, please cite [our paper](https://doi.org/10.1145/3820002.3828591):
+
+```bibtex
+@inproceedings{hauser2026rise,
+  author    = {Hauser, Eric and Warmuth, Kilian and Kempf, Marcel and Harte, Lennard and Carle, Georg},
+  title     = {{RISE}: An {RO-Crate} Profile for Standardizing Research Infrastructure Experimental Artifacts},
+  booktitle = {Proceedings of the 4th ACM Conference on Reproducibility and Replicability},
+  series    = {ACM REP '26},
+  location  = {Delft, Netherlands},
+  publisher = {ACM},
+  year      = {2026},
+  month     = jul,
+  pages     = {167--178},
+  doi       = {10.1145/3820002.3828591}
+}
+```
 
 ## Disclaimer
 

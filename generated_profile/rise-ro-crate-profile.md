@@ -35,6 +35,27 @@ The following resources help developers implement or verify crates against this 
 - TypeScript interfaces — [rise-ro-crate-profile.ts](rise-ro-crate-profile.ts)
 - Pydantic models — [rise_ro_crate_profile.py](rise_ro_crate_profile.py)
 
+## Publication
+
+If you use this profile, please cite our paper:
+
+- Eric Hauser, Kilian Warmuth, Marcel Kempf, Lennard Harte, and Georg Carle. 2026. [RISE: An RO-Crate Profile for Standardizing Research Infrastructure Experimental Artifacts](https://doi.org/10.1145/3820002.3828591). ACM REP '26.
+
+```bibtex
+@inproceedings{hauser2026rise,
+  author    = {Hauser, Eric and Warmuth, Kilian and Kempf, Marcel and Harte, Lennard and Carle, Georg},
+  title     = {{RISE}: An {RO-Crate} Profile for Standardizing Research Infrastructure Experimental Artifacts},
+  booktitle = {Proceedings of the 4th ACM Conference on Reproducibility and Replicability},
+  series    = {ACM REP '26},
+  location  = {Delft, Netherlands},
+  publisher = {ACM},
+  year      = {2026},
+  month     = jul,
+  pages     = {167--178},
+  doi       = {10.1145/3820002.3828591}
+}
+```
+
 ## Related Specifications
 
 This profile builds upon the following specifications:

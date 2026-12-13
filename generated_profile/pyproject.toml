@@ -38,6 +38,7 @@ with open("ro-crate-metadata.json", encoding="utf-8") as f:
 [project.urls]
 Documentation = "https://tumi8.github.io/rise-ro-crate-profile/1.0.1/"
 Repository = "https://github.com/tumi8/rise-ro-crate-profile"
+Paper = "https://doi.org/10.1145/3820002.3828591"
 
 [tool.setuptools]
 py-modules = ["rise_ro_crate_profile"]
