@@ -16,6 +16,11 @@ jobs:
         with:
           python-version: "3.14"
 
+      - name: Check that the package installs and imports
+        run: |
+          pip install -q ./generated_profile
+          python -c "import rise_ro_crate_profile"
+
       - name: Install ruff
         run: pip install -q ruff==0.17.6
 

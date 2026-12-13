@@ -802,8 +802,8 @@ def generate_markdown(data):
                  "(rise-ro-crate-profile-schema.json)")
     lines.append("- TypeScript interfaces — [rise-ro-crate-profile.ts]"
                  "(rise-ro-crate-profile.ts)")
-    lines.append("- Pydantic models — [rise_ro_crate_profile_pydantic.py]"
-                 "(rise_ro_crate_profile_pydantic.py)")
+    lines.append("- Pydantic models — [rise_ro_crate_profile.py]"
+                 "(rise_ro_crate_profile.py)")
     lines.append("")
 
     prefixes = data["prefixes"]
@@ -1267,9 +1267,9 @@ def generate_typescript(data):
 
 def generate_pydantic_models(data, less_strict_object_reference=True):
     """
-    Generate Pydantic models (rise_ro_crate_profile_pydantic.py)
+    Generate Pydantic models (rise_ro_crate_profile.py)
     """
-    print("Generating rise_ro_crate_profile_pydantic.py...")
+    print("Generating rise_ro_crate_profile.py...")
 
     lines = []
     lines.append('"""')
@@ -1627,9 +1627,79 @@ def generate_pydantic_models(data, less_strict_object_reference=True):
     lines.append('')
 
     # Write output
-    out_path = os.path.join(OUTPUT_DIR, "rise_ro_crate_profile_pydantic.py")
+    out_path = os.path.join(OUTPUT_DIR, "rise_ro_crate_profile.py")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
+
+
+def generate_pyproject(data):
+    """
+    Generate pyproject.toml to install the Pydantic models with pip
+    """
+    print("Generating pyproject.toml...")
+
+    meta = data["metadata"]
+    profile_url = meta["url"].rstrip("/") + "/" + meta["version"] + "/"
+
+    # json.dumps quotes and escapes the names as valid TOML strings
+    authors = ", ".join(
+        f"{{ name = {json.dumps(a['name'], ensure_ascii=False)} }}" for a in meta["authors"]
+    )
+
+    readme = f"""# {meta["name_short"]}: Pydantic models
+
+Pydantic models of the [{meta["name"]}]({profile_url}), version {meta["version"]}.
+
+## Installation
+
+```bash
+pip install rise-ro-crate-profile
+```
+
+## Usage
+
+```python
+from rise_ro_crate_profile import ROCrateMetadata
+
+with open("ro-crate-metadata.json", encoding="utf-8") as f:
+    crate = ROCrateMetadata.model_validate_json(f.read())
+```
+"""
+
+    content = f"""# Auto-generated from profile_definition.json
+[build-system]
+requires = ["setuptools >= 77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rise-ro-crate-profile"
+version = "{meta["version"]}"
+description = "Pydantic models of the RISE RO-Crate profile"
+authors = [{authors}]
+license = "{meta["license"]["spdx_id"]}"
+requires-python = ">= 3.9"
+dependencies = ["pydantic >= 2"]
+
+[project.readme]
+content-type = "text/markdown"
+text = '''
+{readme}'''
+
+[project.urls]
+Documentation = "{profile_url}"
+Repository = "{meta["repository"]}"
+
+[tool.setuptools]
+py-modules = ["rise_ro_crate_profile"]
+"""
+
+    out_path = os.path.join(OUTPUT_DIR, "pyproject.toml")
+    with open(out_path, "w", encoding="utf-8") as f:
+        f.write(content)
+
+    # The license file must be next to pyproject.toml to be included in the package
+    with open("LICENSE", "rb") as fsrc, open(os.path.join(OUTPUT_DIR, "LICENSE"), "wb") as fdst:
+        fdst.write(fsrc.read())
 
 
 def main():
@@ -1642,6 +1712,7 @@ def main():
     generate_json_schema(data)
     generate_typescript(data)
     generate_pydantic_models(data)
+    generate_pyproject(data)
 
     print("Done.")
 
