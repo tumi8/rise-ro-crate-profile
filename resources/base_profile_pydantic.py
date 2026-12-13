@@ -15,6 +15,16 @@ class EntityReference(BaseModel):
     model_config = ConfigDict(populate_by_name=True, extra='forbid')
 
 
+class MetadataFileDescriptor(BaseModel):
+    """Describes the metadata file itself"""
+    id: Literal['ro-crate-metadata.json'] = Field(default='ro-crate-metadata.json', alias='@id')
+    type: Literal['CreativeWork'] = Field(default='CreativeWork', alias='@type')
+    about: EntityReference  # Root data entity
+    conformsTo: EntityReference  # RO-Crate version
+
+    model_config = ConfigDict(populate_by_name=True, extra='forbid')
+
+
 class Person(BaseModel):
     """A person"""
     id: str = Field(..., alias='@id')
