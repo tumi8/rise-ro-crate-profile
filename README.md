@@ -92,8 +92,10 @@ If you use this profile, please cite [our paper](https://doi.org/10.1145/3820002
   title     = {{RISE}: An {RO-Crate} Profile for Standardizing Research Infrastructure Experimental Artifacts},
   booktitle = {Proceedings of the 4th ACM Conference on Reproducibility and Replicability},
   series    = {ACM REP '26},
+  location  = {Delft, Netherlands},
   publisher = {ACM},
   year      = {2026},
+  month     = jul,
   pages     = {167--178},
   doi       = {10.1145/3820002.3828591}
 }

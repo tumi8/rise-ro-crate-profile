@@ -35,6 +35,8 @@ preferred-citation:
   collection-title: Proceedings of the 4th ACM Conference on Reproducibility and Replicability
   conference:
     name: ACM REP '26
+    city: Delft
+    country: NL
   publisher:
     name: ACM
   year: 2026
